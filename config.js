@@ -7,5 +7,3 @@ window.CFG = {
   },
   adminEmail: "admin@naza.studio",
   adminPass: "naza2222"
-
- 
